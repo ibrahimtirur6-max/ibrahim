@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix PREMIER IT STOCK MOVEMENT TRACKER",
+  "description": "Enterprise IT inventory and stock movement ERP system managing Central Office and 22 company branches for cartridges, keyboards, and mice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
